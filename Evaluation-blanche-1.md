@@ -9,11 +9,11 @@
 (Note : le barème n’est pas définitif et très susceptible d’évoluer ; il n’est donné qu’à titre indicatif)
 
 +_Bilan_+
-Au total : *11/80*
+Au total : *13/80*
 
 h2. IHM : Interface Homme-Machine (XAML, WPF)
 
-h3. Documents : *13/20*
+h3. Documents : *6/20*
 
 * description du contexte [sur 4 points]
 *_=> 0/4_*
